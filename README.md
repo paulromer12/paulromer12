@@ -5,7 +5,7 @@ Currently learning modern web development tools (React, Node, FastAPI).
 ## Experience
 Experience leading a remote team and the development of dynamic web apps with Jakarta EE and MySQL (See [Moffat Bay](https://github.com/paulromer12/Moffat-Bay)).  
 
-- [Portfolio](https://paulromer12.github.io/)
+- [Portfolio](https://paul-romer.com)
 - [HoneyWestCo Photography](https://honeywestco.com)
 
 ## Education
